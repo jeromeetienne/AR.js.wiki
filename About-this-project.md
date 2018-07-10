@@ -1,0 +1,1 @@
+AR.js was created by Jerome Etienne (@jerome_etienne). This library is based on [ARToolkit](https://github.com/artoolkit), compiled into JavaScript using [emscripten](https://github.com/kripken/emscripten) and [asm.js](http://asmjs.org/), and makes use of [three.js](https://threejs.org/) for creating 3D graphics on the web.
