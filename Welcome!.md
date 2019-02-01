@@ -1,0 +1,1 @@
+Hi, there is no wiki for AR.js actually. Please take a look to the default README, it should contain all informations you need to get started and go deeper on AR.js world.
